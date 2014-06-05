@@ -1,6 +1,6 @@
 **Requested features:**  
-1. Sound redirection option.   
-1. CDROM redirection option.   
+1. Sound redirection option.
+1. CDROM redirection option.
 1. USB scanner redirection option.
 
 **To Do:**  
