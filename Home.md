@@ -4,4 +4,4 @@ Requested features:
 1. USB scanner redirection option.
 
 To Do:
-1. Add > puppet agent --enable to postinstall script.
+1. Add `puppet agent --enable` to postinstall script.
