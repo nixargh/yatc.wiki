@@ -6,6 +6,8 @@
 
 ### System Config
 
+### BUGS
+* Endless scroll in MS Excel after multiple cells selection. Server: MS Windows 2008 R2.
 
 ## Done
 
@@ -18,3 +20,5 @@
 ### System Config
 * Add `puppet agent --enable` to postinstall script.
 * Upgrade script for YATC and FreeRDP.
+
+### BUGS
