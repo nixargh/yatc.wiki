@@ -1,3 +1,6 @@
+
+***
+
 ## To Do
 ### YATC
 * USB scanner redirection option.
@@ -8,6 +11,9 @@
 
 ### BUGS
 * Endless scroll in MS Excel after multiple cells selection. Server: MS Windows 2008 R2.
+
+
+***
 
 ## Done
 
