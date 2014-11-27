@@ -1,6 +1,8 @@
 ## To Do
 ### YATC
-* USB scanner redirection option.  
+* USB scanner redirection option.
+* Option to shutdown the system after 10 minutes without RDP session.
+* Write current YATC version to `~/.yatc/version` file at startup.
 
 ### System Config
 
