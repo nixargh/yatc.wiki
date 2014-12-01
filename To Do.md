@@ -9,7 +9,7 @@
 ### System Config
 
 ### BUGS
-
+* Endless scroll in web browser after selection by mouse. Server: MS Windows 2008 R2.
 
 ***
 
