@@ -4,7 +4,6 @@
 ## To Do
 ### YATC
 * USB scanner redirection option.
-* Option to shutdown the system after 10 minutes without RDP session.
 
 ### System Config
 
@@ -21,6 +20,7 @@
 * Keep config through upgrade procedure.
 * Write current YATC version to `~/.yatc/version` file at startup.
 * Add "2X RDP client" as RDP backend.
+* Option to shutdown the system after RDP inactivity. Threshold is configurable.
 
 ### System Config
 * Add `puppet agent --enable` to postinstall script.
