@@ -8,6 +8,8 @@
 ### System Config
 * Add support for new version of 2xclient (3417).
 * Change link on 2xclient from latest to particular version (http://www.2x.com/downloads/builds/applicationserver/14.0.3213/2XClient.deb).
+* Check installation on Ubuntu 14.04.3.
+* Check installation on x64.
 
 ### BUGS
 
