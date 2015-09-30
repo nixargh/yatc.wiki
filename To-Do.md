@@ -4,6 +4,7 @@
 ## To Do
 ### YATC
 * USB scanner redirection option.
+* Write some stuff for USB devices mount and get rid of autofs.
 
 ### System Config
 * Add support for new version of 2xclient (3417).
