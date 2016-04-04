@@ -9,7 +9,8 @@ HowTo:
 * Download post-install script from github:  
 `cd /tmp`  
 `wget https://raw.githubusercontent.com/nixargh/yatc/master/sysconf/post-install.sh`
-* Run it:  
-`bash ./post-install.sh`
+* Run it:
+  * freerdp: `bash ./post-install.sh freerdp`
+  * 2xclient: `bash ./post-install.sh 2xclient`
 * Wait while script setuping thin client.
 * Use.
