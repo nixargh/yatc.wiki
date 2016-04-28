@@ -4,6 +4,7 @@
 ## To Do
 ### YATC
 * USB scanner redirection option.
+* Mount USB drives not detected as 'removable'.
 
 ### System Config
 * Add support for new version of 2xclient (3417).
